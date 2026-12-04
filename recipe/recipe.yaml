@@ -1,5 +1,5 @@
 context:
-  version: "1.0.0"
+  version: "1.1.1"
 
 package:
   name: libserial
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/crayzeewulf/libserial/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 063142d6bfe08898316e9a6055f2ddeedef56de06f7cfc8dcdfecc6efabf4bdd
+  sha256: 6a6a445215eec09c7c25e68d9416836c7ee644d7236183c901e527cba03ce8fd
   patches:
     # Backport making docs/tests/examples/python components optional in CMake;
     # see https://github.com/crayzeewulf/libserial/pull/133 and
